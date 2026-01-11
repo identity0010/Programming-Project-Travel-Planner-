@@ -1,0 +1,116 @@
+<!--Made by Godstime Ughe-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atlas Travel Planner</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.28.0/feather.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="antialiased text-slate-800 bg-gradient-to-b from-sky-50 to-white">
+
+  <nav class="bg-white/60 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-red-600 to-rose-500 flex items-center justify-center text-white font-bold">AT</div>
+          <div>
+            <a href="#" class="text-xl font-semibold tracking-wide">Atlas Travel</a><br />
+            <span class="text-xs text-slate-500">Plan • Book • Explore</span>
+          </div>
+        </div>
+        <div class="hidden md:flex items-center gap-6">
+          <a class="text-slate-600 hover:text-rose-600" href="#">Home</a>
+          <a class="text-slate-600 hover:text-rose-600" href="#planner">Trip Planner</a>
+          <a class="text-slate-600 hover:text-rose-600" href="#trips">My Trips</a>
+        </div>
+        <div class="flex items-center gap-3">
+          <button id="btn-demo" class="bg-rose-600 text-white px-4 py-2 rounded-lg shadow hover:brightness-105">Demo</button>
+        </div>
+        <!--Made by Serhii Stepanov-->
+        <div class="flex gap-3" id="autbuttons">
+          <a href="login.html" class="px-4 py-2 rounded-lg border">Log in</a>
+          <a href="register.html" class="px-4 py-2 rounded-lg border">Register</a>
+        </div>
+
+        <button id="logoutBtn" class="px-4 py-2 rounded-lg border hidden">Log out</button>
+        <button id="adminBtn" style="display:none">Admin Panel</button>
+
+
+      </div>
+      <!--Made by Godstime Ughe-->
+    </div>
+  </nav>
+
+  <header class="relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div class="space-y-6">
+          <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900">Plan your next journey with <span class="text-rose-600">confidence</span></h1>
+          <p class="text-lg text-slate-600 max-w-xl">Add destinations, track dates and budget, and check live weather — all in one beautiful place. Lightweight, fast, and easy to use.</p>
+
+          <div class="flex gap-3">
+            <a href="#planner" class="inline-flex items-center gap-2 bg-rose-600 text-white px-5 py-3 rounded-lg shadow">Start planning</a>
+            <a href="#trips" class="inline-flex items-center gap-2 text-rose-600 border border-rose-200 px-5 py-3 rounded-lg">View trips</a>
+          </div>
+
+          <div class="mt-6 text-sm text-slate-500">Tip: Click <span class="font-medium">Demo</span> in the navbar to load example trips.</div>
+        </div>
+
+        <div class="relative">
+          <div class="bg-white/90 backdrop-blur rounded-2xl p-6 shadow-xl border border-slate-100">
+            <h3 class="text-xl font-semibold text-slate-800 mb-3">Quick Trip Planner</h3>
+
+            <form id="tripForm" class="grid grid-cols-1 gap-2">
+              <input id="destination" type="text" placeholder="Destination (e.g. Istanbul)" required class="input" />
+              <div class="grid grid-cols-2 gap-2">
+                <input id="startDate" type="date" required class="input" />
+                <input id="endDate" type="date" required class="input" />
+              </div>
+              <input id="budget" type="number" min="0" placeholder="Budget (USD)" required class="input" />
+
+              <div class="flex gap-2">
+                <button type="submit" class="flex-1 bg-rose-600 text-white py-2 rounded-lg shadow hover:brightness-105">Add Trip</button>
+                <button id="btn-clear" type="button" class="flex-1 bg-slate-100 text-slate-700 py-2 rounded-lg">Clear</button>
+              </div>
+            </form>
+
+
+    <div class="h-20 md:h-28 bg-gradient-to-b from-white to-transparent -mt-6 pointer-events-none"></div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6">
+
+    <section id="content" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+      <div id="trips" class="lg:col-span-2 space-y-4">
+        <h2 class="text-2xl font-semibold mb-2">My Trips</h2>
+        <div id="tripList" class="space-y-3">
+        </div>
+      </div>
+
+      <aside class="order-first lg:order-last">
+        <h3 class="text-lg font-semibold">Weather Snapshot</h3>
+        <div id="weather" class="mt-3 rounded-2xl bg-white p-4 shadow border border-slate-100 min-h-[120px]">
+          <p class="text-sm text-slate-500">Add a trip or click a trip to load weather.</p>
+        </div>
+      </aside>
+
+    </section>
+
+    <footer class="mt-12 mb-12 text-center text-slate-500">
+      <p>Made by Godstime Ughe and Serhii Stepanov • Demo Travel Planner • No backend required</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
