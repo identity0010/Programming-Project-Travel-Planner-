@@ -49,7 +49,7 @@ if (adminBtn) {
 
 //admin action
 adminBtn?.addEventListener("click", () => {
-  alert("Admin panel (demo only)");
+  alert("Admin panel for showcase");
 });
 
 
